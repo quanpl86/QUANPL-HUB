@@ -36,8 +36,8 @@ package = "@netlify/plugin-nextjs"
 # Builder Studio is deployed independently; keep the portal and its assets intact.
 [[redirects]]
   from = "/builder-studio"
-  to = "/builder-studio/"
-  status = 301
+  to = "https://kingdragon-builder-studio.netlify.app/builder-studio/"
+  status = 200
   force = true
 
 [[redirects]]
