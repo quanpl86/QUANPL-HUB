@@ -32,3 +32,16 @@ package = "@netlify/plugin-nextjs"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
     Cross-Origin-Resource-Policy = "same-origin"
+
+# Builder Studio is deployed independently; keep the portal and its assets intact.
+[[redirects]]
+  from = "/builder-studio"
+  to = "/builder-studio/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/builder-studio/*"
+  to = "https://kingdragon-builder-studio.netlify.app/builder-studio/:splat"
+  status = 200
+  force = true
